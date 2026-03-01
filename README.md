@@ -1,41 +1,32 @@
-# 🔐 Sentinel – Secure Authentication & Access Control System
+🔐 Sentinel – Secure Authentication & Access Control System
 
-Sentinel is a cybersecurity-focused web application designed to provide secure user authentication and protect systems against unauthorized access. It implements modern security mechanisms such as password hashing, OTP-based verification, brute-force protection, and secure session handling.
+Sentinel is a cybersecurity-focused web application built to ensure secure user authentication and prevent unauthorized access.
 
----
+It integrates advanced security features such as password hashing, OTP-based email verification, brute-force protection, account lock mechanisms, and secure session management to enhance system security.
 
-## 🚀 Features
+🛠 Tech Stack
 
-- 🔐 Secure User Registration & Login
-- 🛡 Password Hashing (No plain-text storage)
-- 📧 Email-based OTP Verification
-- 🚨 Account Lock after Multiple Failed Login Attempts
-- 🔄 Secure Password Reset System
-- 🧠 Brute-force Attack Prevention
-- ⏳ Session Management & Timeout Handling
-- 🎨 Professional & Responsive UI
+Python (Flask) | SQLite | HTML | CSS | SMTP (Gmail)
 
----
+🔒 Core Security Features
 
-## 🛠 Tech Stack
+Hashed password storage
 
-- **Backend:** Python (Flask)
-- **Database:** SQLite
-- **Frontend:** HTML, CSS
-- **Security:** Password Hashing, OTP Verification
-- **Email Service:** SMTP (Gmail App Password)
+OTP verification system
 
----
+Account lock after multiple failed attempts
 
-## 🔒 Security Mechanisms Implemented
+Login attempt tracking
 
-- Hashed Password Storage
-- Account Lock Mechanism
-- Login Attempt Tracking
-- Secure Session Handling
-- Input Validation
-- Protection Against Brute-force Attacks
+Secure session handling
 
----
+Password reset mechanism
 
-## 📂 Project Structure
+👨‍💻 Author
+
+MADHAV KRISHNA K
+🔗 LinkedIn: https://www.linkedin.com/in/madhav-krishna-k-392617319/
+<img width="1366" height="768" alt="Screenshot 2026-03-01 185243" src="https://github.com/user-attachments/assets/56d0a579-e40f-44d7-98dd-0f8c1905c75d" />
+<img width="1366" height="768" alt="Screenshot 2026-03-01 185315" src="https://github.com/user-attachments/assets/b94aab9f-12c8-4f89-8ed4-b4b8e6265e13" />
+
+<img width="1366" height="768" alt="Screenshot 2026-03-01 185137" src="https://github.com/user-attachments/assets/0d70b97e-e3ee-4f59-9c8f-e6fbc04a4d5f" />
