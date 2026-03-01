@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card shadow-lg p-4 mx-auto auth-card">
+    <h3 class="text-center mb-3">Create Account</h3>
+
+    <form method="POST">
+        <div class="mb-3">
+            <input type="text" name="username" class="form-control" placeholder="Username" required>
+        </div>
+
+        <div class="mb-3">
+            <input type="email" name="email" class="form-control" placeholder="Email" required>
+        </div>
+
+        <div class="mb-3">
+            <input type="password" id="password" name="password"
+                   class="form-control" placeholder="Password"
+                   required onkeyup="checkStrength()">
+            <small id="strength"></small>
+        </div>
+
+        <button class="btn btn-primary w-100">Register</button>
+    </form>
+
+    <div class="text-center mt-3">
+        <a href="/login">Already have account? Login</a>
+    </div>
+</div>
+
+<script>
+function checkStrength() {
+    let pass = document.getElementById("password").value;
+    let strength = document.getElementById("strength");
+
+    let strong = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$/;
+
+    if (strong.test(pass)) {
+        strength.innerHTML = "Strong Password ✅";
+        strength.style.color = "green";
+    } else if (pass.length >= 6) {
+        strength.innerHTML = "Medium Password ⚠";
+        strength.style.color = "orange";
+    } else {
+        strength.innerHTML = "Weak Password ❌";
+        strength.style.color = "red";
+    }
+}
+</script>
+
+{% endblock %}

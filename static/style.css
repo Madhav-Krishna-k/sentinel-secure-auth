@@ -1,0 +1,35 @@
+body {
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+.auth-card {
+    max-width: 400px;
+}
+
+.dark-mode {
+    background: #121212 !important;
+    color: white;
+}
+
+.dark-mode .card {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .navbar {
+    background: #000 !important;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+table {
+    background: white;
+}
