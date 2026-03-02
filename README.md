@@ -22,11 +22,14 @@ Secure session handling
 
 Password reset mechanism
 
+<img width="1366" height="641" alt="Screenshot 2026-03-01 185315" src="https://github.com/user-attachments/assets/6bf341ac-6f97-4aae-a54c-e710637a6e7b" />
+
+<img width="1366" height="643" alt="Screenshot 2026-03-01 185243" src="https://github.com/user-attachments/assets/e226c9b3-65e0-4652-97f1-295c85a3f9c1" />
+
+
+
 👨‍💻 Author
 
 MADHAV KRISHNA K
 🔗 LinkedIn: https://www.linkedin.com/in/madhav-krishna-k-392617319/
-<img width="1366" height="768" alt="Screenshot 2026-03-01 185243" src="https://github.com/user-attachments/assets/56d0a579-e40f-44d7-98dd-0f8c1905c75d" />
-<img width="1366" height="768" alt="Screenshot 2026-03-01 185315" src="https://github.com/user-attachments/assets/b94aab9f-12c8-4f89-8ed4-b4b8e6265e13" />
 
-<img width="1366" height="768" alt="Screenshot 2026-03-01 185137" src="https://github.com/user-attachments/assets/0d70b97e-e3ee-4f59-9c8f-e6fbc04a4d5f" />
